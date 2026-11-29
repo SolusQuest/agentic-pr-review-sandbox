@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
         with:
           repository: SolusQuest/agentic-pr-review
-          ref: cada46bf01095cec2fe9f7417861a8f8b9b879a3
+          ref: ed099eb05e67397dd3364de478ee8dc1e6ee5ad3
           path: control
           fetch-depth: 0
           persist-credentials: false
